@@ -1,4 +1,4 @@
-# Stock portfolio tracker by Avishkar bhosale
+# Stock portfolio tracker by Avishkar bhosale hehe haha
 
 import csv
 from colorama import init, Fore, Style
